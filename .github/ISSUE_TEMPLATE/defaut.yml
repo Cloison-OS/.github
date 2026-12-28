@@ -1,0 +1,32 @@
+name: Défaut / Bug
+description: Un comportement qui n'est pas celui attendu. / Something does not work as expected.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Vulnérabilité ? N'ouvrez pas de ticket** : utilisez le [signalement privé](https://github.com/Cloison-OS/.github/security/advisories/new).
+        **Security flaw? Do not file it here**: use [private reporting](https://github.com/Cloison-OS/.github/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Version ou commit / Version or commit
+    validations:
+      required: true
+  - type: textarea
+    id: etapes
+    attributes:
+      label: Étapes pour reproduire / Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: resultat
+    attributes:
+      label: Résultat attendu et résultat obtenu / Expected and actual result
+    validations:
+      required: true
+  - type: textarea
+    id: journaux
+    attributes:
+      label: Journaux / Logs
+      description: Retirez les secrets, adresses et noms internes. / Remove secrets, addresses and internal names.
+      render: text

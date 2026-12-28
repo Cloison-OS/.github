@@ -11,4 +11,6 @@ CloisonOS est une distribution routeur/firewall dérivée de **FreeBSD**, durcie
 
 Stack : FreeBSD, ZFS, pf, BIRD2, strongSwan (IKEv2 uniquement).
 
-> Projet en phase de **conception** : pas encore de release.
+> **En développement** : aucune image n'est encore publiée.
+>
+> [Contribuer](https://github.com/Cloison-OS/.github/blob/main/CONTRIBUTING.md) · [Signaler une vulnérabilité / Report a vulnerability](https://github.com/Cloison-OS/.github/blob/main/SECURITY.md)
