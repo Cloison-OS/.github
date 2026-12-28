@@ -29,7 +29,7 @@ N'essayez que vos propres installations, jamais les systèmes ni les données d'
 
 ## Versions
 
-CloisonOS est en développement : aucune image n'est publiée. Le client Windows n'existe qu'en pré-versions d'essai, à ne pas utiliser en production, et sa publication est suspendue.
+CloisonOS est en développement : aucune image n'est publiée. Le client Windows est un prototype : ses pré-versions d'essai ont été retirées et sa publication est suspendue.
 
 ---
 
@@ -62,4 +62,4 @@ Only test your own installations, never other people's systems or data.
 
 ## Versions
 
-CloisonOS is under development: no image has been released. The Windows client exists only as test pre-releases, not for production use, and its publication is on hold.
+CloisonOS is under development: no image has been released. The Windows client is a prototype: its test pre-releases have been withdrawn and its publication is on hold.
